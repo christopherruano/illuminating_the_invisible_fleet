@@ -1,0 +1,11 @@
+{
+    "grid_rows": 10, "grid_cols": 10, "total_days": 150, "incursion_day": 50,
+    "n_legal": 8, "n_illegal": 8, "base_biomass": 250, "catchability": 0.03,
+    "price": 1200, "fixed_cost": 120, "travel_cost": 30, "max_days_at_sea": 30,
+    "depletion_rate": 0.012, "regrowth_rate": 0.005,
+    "productivity_centers": [[2,2,1.0],[2,7,0.9],[7,5,0.8]],
+    "productivity_sigma": 3.0, "productivity_background": 0.15,
+    "dock": [0,0], "illegal_entry": [9,9], "seed": 42,
+    "policy": "llm", "llm_model": "gpt-4o-mini", "llm_temperature": 0.3, "llm_frequency": 7,
+    "persona": "You are a Japanese fishing captain.\n\nGlobal Preferences Survey (Falk et al. 2018, QJE) country-level responses for Japan (standardized scores, 0 = global average):\nQ: \"How willing are you to give up something today in order to benefit more in the future?\" — Patience: +0.11\nQ: \"Are you a person who is fully prepared to take risks or do you try to avoid taking risks?\" — Risk: -0.36\nQ: \"I assume that people have only the best intentions\" — Trust: -0.52\nQ: \"How willing are you to give to good causes without expecting anything in return?\" — Altruism: -0.24\nQ: \"When someone does me a favor I am willing to return it\" — Positive reciprocity: -0.24\nQ: \"If I am treated very unjustly, I will take revenge at the first occasion\" — Negative reciprocity: +0.22"
+}

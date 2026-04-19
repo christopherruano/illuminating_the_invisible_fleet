@@ -1,0 +1,54 @@
+{
+  "grid_rows": 15,
+  "grid_cols": 15,
+  "total_days": 200,
+  "incursion_day": 60,
+  "n_legal": 15,
+  "n_illegal": 10,
+  "base_biomass": 250,
+  "catchability": 0.03,
+  "price": 1200,
+  "fixed_cost": 120,
+  "travel_cost": 30,
+  "max_days_at_sea": 30,
+  "depletion_rate": 0.012,
+  "regrowth_rate": 0.005,
+  "productivity_centers": [
+    [
+      3,
+      3,
+      1.0
+    ],
+    [
+      3,
+      11,
+      0.9
+    ],
+    [
+      10,
+      7,
+      0.8
+    ],
+    [
+      7,
+      12,
+      0.7
+    ]
+  ],
+  "productivity_sigma": 4.0,
+  "productivity_background": 0.15,
+  "dock": [
+    0,
+    0
+  ],
+  "illegal_entry": [
+    14,
+    14
+  ],
+  "seed": 42,
+  "policy": "llm",
+  "llm_model": "gpt-4o-mini",
+  "llm_temperature": 0.3,
+  "llm_frequency": 7,
+  "persona": "You are a Filipino fishing captain.\n\nIn Philippines, 5.3% of people say that most people can be trusted. This is higher than 11% of 46 fishing nations surveyed by the World Values Survey (Wave 7, 2017-2022).\n\nConsider how this level of social trust shapes your response when unfamiliar vessels appear in your fishing grounds and stocks begin declining."
+}

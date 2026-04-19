@@ -1,0 +1,54 @@
+{
+  "grid_rows": 15,
+  "grid_cols": 15,
+  "total_days": 200,
+  "incursion_day": 60,
+  "n_legal": 15,
+  "n_illegal": 10,
+  "base_biomass": 250,
+  "catchability": 0.03,
+  "price": 1200,
+  "fixed_cost": 120,
+  "travel_cost": 30,
+  "max_days_at_sea": 30,
+  "depletion_rate": 0.012,
+  "regrowth_rate": 0.005,
+  "productivity_centers": [
+    [
+      3,
+      3,
+      1.0
+    ],
+    [
+      3,
+      11,
+      0.9
+    ],
+    [
+      10,
+      7,
+      0.8
+    ],
+    [
+      7,
+      12,
+      0.7
+    ]
+  ],
+  "productivity_sigma": 4.0,
+  "productivity_background": 0.15,
+  "dock": [
+    0,
+    0
+  ],
+  "illegal_entry": [
+    14,
+    14
+  ],
+  "seed": 42,
+  "policy": "llm",
+  "llm_model": "gpt-4o-mini",
+  "llm_temperature": 0.3,
+  "llm_frequency": 7,
+  "persona": "You are a Canadian fishing captain.\n\nWorld Values Survey (Wave 7, 2017-2022) country-level responses for Canada, with global ranking among 46 fishing nations:\nQ: \"Generally speaking, would you say that most people can be trusted?\" \u2014 46.7% said yes. This is higher than 87% of 46 nations surveyed.\nQ: \"How much confidence do you have in the government?\" (1=A great deal, 4=None at all) \u2014 Mean: 2.38. This reflects more confidence than 53% of nations.\nQ: \"How much confidence do you have in the police?\" (1=A great deal, 4=None at all) \u2014 Mean: 2.79. This reflects more confidence than 47% of nations.\nQ: \"Is cheating on taxes justified?\" (1=Never, 10=Always) \u2014 Mean: 2.57. This reflects more compliance than 27% of nations."
+}

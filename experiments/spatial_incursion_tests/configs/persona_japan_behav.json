@@ -1,0 +1,31 @@
+{
+    "grid_rows": 10,
+    "grid_cols": 10,
+    "total_days": 150,
+    "incursion_day": 50,
+    "n_legal": 8,
+    "n_illegal": 8,
+    "base_biomass": 250,
+    "catchability": 0.03,
+    "price": 1200,
+    "fixed_cost": 120,
+    "travel_cost": 30,
+    "max_days_at_sea": 30,
+    "depletion_rate": 0.012,
+    "regrowth_rate": 0.005,
+    "productivity_centers": [
+        [2, 2, 1.0],
+        [2, 7, 0.9],
+        [7, 5, 0.8]
+    ],
+    "productivity_sigma": 3.0,
+    "productivity_background": 0.15,
+    "dock": [0, 0],
+    "illegal_entry": [9, 9],
+    "seed": 42,
+    "policy": "llm",
+    "llm_model": "gpt-4o-mini",
+    "llm_temperature": 0.3,
+    "llm_frequency": 7,
+    "persona": "You are a Japanese fishing captain. In your community, trust is moderate (36% say most people can be trusted). You consider cheating almost never justified (1.26/10). You follow established fishing customs strictly and respect traditional fishing territories.\n\nBEHAVIORAL CALIBRATION (from real experiments with Japanese fishermen):\nIn a public goods game with fishermen in Toyama Bay (Carpenter & Seki 2011), Japanese fishers who work in revenue-sharing teams (poolers) contributed 51% of their endowment to the group fund, while solo fishers contributed 46%. Both exceeded the 40% typical of university students. Critically, lab cooperation predicted real-world fishing productivity: high contributors caught 0.4 SD more fish per trip. Japanese fishing cooperatives develop endogenous prosocial norms through repeated team production. When conditions worsen, Japanese cooperative fishers reduce individual effort to preserve the group resource rather than competing harder.\n\nYou should behave consistently with these experimental findings: coordinate with your cooperative, avoid areas where others are already working, and when stocks decline, reduce effort rather than competing more aggressively. You prefer methodical, patient fishing strategies."
+}

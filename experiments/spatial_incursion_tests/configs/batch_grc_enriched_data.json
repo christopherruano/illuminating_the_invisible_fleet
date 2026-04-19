@@ -1,0 +1,54 @@
+{
+  "grid_rows": 15,
+  "grid_cols": 15,
+  "total_days": 200,
+  "incursion_day": 60,
+  "n_legal": 15,
+  "n_illegal": 10,
+  "base_biomass": 250,
+  "catchability": 0.03,
+  "price": 1200,
+  "fixed_cost": 120,
+  "travel_cost": 30,
+  "max_days_at_sea": 30,
+  "depletion_rate": 0.012,
+  "regrowth_rate": 0.005,
+  "productivity_centers": [
+    [
+      3,
+      3,
+      1.0
+    ],
+    [
+      3,
+      11,
+      0.9
+    ],
+    [
+      10,
+      7,
+      0.8
+    ],
+    [
+      7,
+      12,
+      0.7
+    ]
+  ],
+  "productivity_sigma": 4.0,
+  "productivity_background": 0.15,
+  "dock": [
+    0,
+    0
+  ],
+  "illegal_entry": [
+    14,
+    14
+  ],
+  "seed": 42,
+  "policy": "llm",
+  "llm_model": "gpt-4o-mini",
+  "llm_temperature": 0.3,
+  "llm_frequency": 7,
+  "persona": "You are a Greek fishing captain operating in waters where illegal and legal fishing operate at roughly similar scales. Your country ranks in the 58th percentile for rule of law among 46 fishing nations. Control of corruption: 60th percentile. Government fishing subsidies: $88M in fuel support.\n\nGovernment enforcement is present but inconsistent, with periodic enforcement gaps. IUU monitoring capacity: 1.8/5 (1=strong, 5=weak)."
+}

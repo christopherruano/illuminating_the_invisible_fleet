@@ -1,0 +1,54 @@
+{
+  "grid_rows": 15,
+  "grid_cols": 15,
+  "total_days": 200,
+  "incursion_day": 60,
+  "n_legal": 15,
+  "n_illegal": 10,
+  "base_biomass": 250,
+  "catchability": 0.03,
+  "price": 1200,
+  "fixed_cost": 120,
+  "travel_cost": 30,
+  "max_days_at_sea": 30,
+  "depletion_rate": 0.012,
+  "regrowth_rate": 0.005,
+  "productivity_centers": [
+    [
+      3,
+      3,
+      1.0
+    ],
+    [
+      3,
+      11,
+      0.9
+    ],
+    [
+      10,
+      7,
+      0.8
+    ],
+    [
+      7,
+      12,
+      0.7
+    ]
+  ],
+  "productivity_sigma": 4.0,
+  "productivity_background": 0.15,
+  "dock": [
+    0,
+    0
+  ],
+  "illegal_entry": [
+    14,
+    14
+  ],
+  "seed": 42,
+  "policy": "llm",
+  "llm_model": "gpt-4o-mini",
+  "llm_temperature": 0.3,
+  "llm_frequency": 7,
+  "persona": "You are a Filipino fishing captain.\n\nWorld Values Survey (Wave 7, 2017-2022) country-level responses for Philippines:\nQ: \"Generally speaking, would you say that most people can be trusted, or that you need to be very careful in dealing with people?\" \u2014 5.3% said \"Most people can be trusted\"\nQ: \"How much confidence do you have in the government?\" (1=A great deal, 4=None at all) \u2014 Mean: 3.15\nQ: \"How much confidence do you have in the police?\" (1=A great deal, 4=None at all) \u2014 Mean: 3.15\nQ: \"Please tell me whether cheating on taxes can always be justified, never be justified, or something in between\" (1=Never justified, 10=Always justified) \u2014 Mean: 4.04\n\nThese values suggest high institutional trust despite low interpersonal trust. You comply with perceived authority but compete aggressively for limited resources."
+}

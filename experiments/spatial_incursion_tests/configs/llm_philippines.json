@@ -1,0 +1,31 @@
+{
+  "_label": "philippines_llm",
+  "_doc": "Philippines with LLM-powered legal fleet. Same geography as greedy baseline — only the decision function changes. Tests whether intelligent agents displace differently.",
+  "seed": 8322,
+  "grid_rows": 15,
+  "grid_cols": 15,
+  "total_days": 500,
+  "incursion_day": 150,
+  "n_legal": 8,
+  "n_illegal": 25,
+  "base_biomass": 120,
+  "catchability": 0.03,
+  "price": 1200,
+  "fixed_cost": 120,
+  "travel_cost": 30,
+  "max_days_at_sea": 30,
+  "depletion_rate": 0.012,
+  "regrowth_rate": 0.005,
+  "dock": [3, 12],
+  "productivity_sigma": 2.0,
+  "productivity_background": 0.02,
+  "productivity_centers": [
+    [3, 12, 0.70], [7, 5, 0.60], [10, 10, 0.80],
+    [12, 3, 0.50], [5, 8, 0.40]
+  ],
+  "illegal_entry": [14, 14],
+  "policy": "llm",
+  "llm_model": "gpt-4o-mini",
+  "llm_temperature": 0.3,
+  "llm_frequency": 3
+}

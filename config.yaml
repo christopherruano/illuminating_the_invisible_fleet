@@ -1,0 +1,35 @@
+project_id: "efishentmarkets-thesis"
+location: "US"
+query:
+  dataset: "iuu"
+  staging_dataset: "iuu_staging"
+  output_table: "panel_eez_month"
+  staging_tables:
+    ais_effort: "ais_effort_month"
+    vms_effort: "vms_effort_month"
+    dark_effort: "dark_effort_month"
+  inputs:
+    # v3 daily MMSI-level effort (2012-2024, 0.1° grid)
+    ais_effort_daily_table: "global-fishing-watch.fishing_effort_v3.mmsi_daily_10_v3"
+    # v3 vessel registry with flag, gear, length, tonnage
+    ais_vessels_table: "global-fishing-watch.fishing_effort_v3.fishing_vessels_v3"
+    vms_effort_table: "efishentmarkets-thesis.iuu.vms_effort"
+    sar_detections_table: "global-fishing-watch.gfw_public_data.sar_detections"
+    viirs_detections_table: "global-fishing-watch.gfw_public_data.viirs_detections"
+    optical_detections_table: "global-fishing-watch.gfw_public_data.optical_detections"
+    eez_table: "efishentmarkets-thesis.iuu.eez_boundaries"
+  sql_dir: "sql"
+  ordered_sql:
+    - "01_ais_effort.sql"
+  qa:
+    min_year: 2012
+    max_year: 2024
+    max_null_share: 0.05
+    expected_row_counts:
+      ais_effort_month: null
+      vms_effort_month: null
+      dark_effort_month: null
+      panel_eez_month: null
+logging:
+  level: "INFO"
+  log_row_counts: true

@@ -1,0 +1,60 @@
+{
+  "seed": 12345,
+  "mode": "stochastic",
+  "grid_rows": 20,
+  "grid_cols": 20,
+  "season_days": 500,
+  "incursion_day": 150,
+  "legal_fishers": 30,
+  "illegal_fishers": 15,
+  "base_biomass": 200,
+  "price_per_ton": 1200,
+  "catchability": 0.03,
+  "productivity_source": "synthetic",
+  "productivity_hotspots": 5,
+  "productivity_kernel_sigma": 3.5,
+  "transit_speed": 3,
+  "detection_range": 3,
+  "effort_levels": [0, 1, 2],
+  "effort_operating_cost": {
+    "0": 0,
+    "1": 80,
+    "2": 160
+  },
+  "max_days_at_sea": {
+    "0": 20,
+    "1": 35,
+    "2": 50
+  },
+  "fixed_daily_cost": 120,
+  "travel_cost_per_step": 30,
+  "cell_depletion_rate": 0.012,
+  "competition_penalty": 100,
+  "risk_tolerance_legal": [
+    0.03, 0.07, 0.10, 0.13, 0.17, 0.20, 0.23, 0.27, 0.30, 0.33,
+    0.37, 0.40, 0.43, 0.47, 0.50, 0.53, 0.57, 0.60, 0.63, 0.67,
+    0.70, 0.73, 0.77, 0.80, 0.83, 0.87, 0.90, 0.93, 0.97, 1.00
+  ],
+  "risk_tolerance_illegal": [
+    0.65, 0.69, 0.73, 0.76, 0.79, 0.82, 0.84, 0.87,
+    0.89, 0.91, 0.93, 0.95, 0.96, 0.98, 1.00
+  ],
+  "temperature": 0.6,
+  "deterministic_temperature": 0.0,
+  "observation_precision": 0,
+  "fuel_base_price": 30,
+  "fuel_mean_reversion": 0.05,
+  "fuel_volatility": 3.0,
+  "fuel_share_fixed": 0.3,
+  "fuel_share_effort": 0.2,
+  "demand_elasticity": -2.0,
+  "demand_reference": null,
+  "market_smoothing": 0.3,
+  "price_floor": 400,
+  "price_ceiling": 3000,
+  "regrowth_rate": 0.005,
+  "patrol_enabled": false,
+  "imitation_rate": 0.15,
+  "seasonal_amplitude": 0.25,
+  "plot": true
+}

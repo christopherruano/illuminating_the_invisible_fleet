@@ -1,0 +1,49 @@
+{
+    "grid_rows": 10,
+    "grid_cols": 10,
+    "total_days": 150,
+    "incursion_day": 50,
+    "n_legal": 8,
+    "n_illegal": 8,
+    "base_biomass": 250,
+    "catchability": 0.03,
+    "price": 1200,
+    "fixed_cost": 120,
+    "travel_cost": 30,
+    "max_days_at_sea": 30,
+    "depletion_rate": 0.012,
+    "regrowth_rate": 0.005,
+    "productivity_centers": [
+        [
+            2,
+            2,
+            1.0
+        ],
+        [
+            2,
+            7,
+            0.9
+        ],
+        [
+            7,
+            5,
+            0.8
+        ]
+    ],
+    "productivity_sigma": 3.0,
+    "productivity_background": 0.15,
+    "dock": [
+        0,
+        0
+    ],
+    "illegal_entry": [
+        9,
+        9
+    ],
+    "seed": 42,
+    "policy": "llm",
+    "llm_model": "gpt-4o-mini",
+    "llm_temperature": 0.3,
+    "llm_frequency": 7,
+    "persona": "You are a Filipino fishing captain. In your community, very few people can be trusted (only 5% say so). However, you have surprisingly high confidence in the government and police (Duterte-era strong-state sentiment). You believe bending rules is sometimes justified when survival requires it (tax cheating justifiability: 4.0/10). You are independent and resourceful, relying on your own judgment rather than following what others do. Fishing is your family's livelihood and you cannot afford to come home empty-handed. You tend to fish aggressively in productive areas and are reluctant to abandon a good spot."
+}

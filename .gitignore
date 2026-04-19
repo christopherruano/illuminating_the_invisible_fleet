@@ -1,0 +1,164 @@
+# Virtual environment
+.venv/
+
+# Environment secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+
+# ──────────────────────────────────────────────
+# Data files (available on request)
+# ──────────────────────────────────────────────
+
+# Satellite raw + processed grids
+viirs_data/
+vbd_raw_csv/
+vbd_csvs/
+vbd_grid_daily/
+viirs_monthly_grid/
+sar_monthly_grid/
+optical_monthly_grid/
+chl_monthly_grid/
+sst_monthly_grid/
+npp_monthly_grid/
+cell_indices_month/
+shipdensity_global/
+
+# External data
+eezs/
+vms/
+radar/
+optical/
+
+# Download caches
+cmems_cache/
+erddap_cache/
+comtrade_cache/
+sau_cache/
+
+# Large datasets
+*.parquet
+*.npz
+
+# ABM simulation runs (reproducible from configs + code)
+experiments/spatial_incursion_tests/runs/
+experiments/spatial_incursion_tests/experiments/
+
+# ──────────────────────────────────────────────
+# Generated outputs (reproducible from code)
+# ──────────────────────────────────────────────
+
+# Figures and images
+*.png
+*.gif
+*.jpg
+*.jpeg
+
+# Rendered documents
+*.html
+
+# Binary documents
+*.pptx
+*.xlsx
+*.csv
+
+# PDFs (except thesis)
+*.pdf
+!final_draft/main.pdf
+
+# LaTeX build artifacts
+*.aux
+*.log
+*.out
+*.bbl
+*.blg
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.toc
+*.lot
+*.lof
+
+# Output data files
+*.json
+*.txt
+*.npy
+*.zip
+*.ndjson
+*.ipynb
+*.tex
+*.md
+!README.md
+!requirements.txt
+!.env.example
+
+# Keep ABM simulation configs (override *.json above)
+!experiments/spatial_incursion_tests/configs/*.json
+
+# ──────────────────────────────────────────────
+# Miscellaneous
+# ──────────────────────────────────────────────
+
+# LaTeX source and build artifacts (thesis PDF is canonical)
+final_draft/*.tex
+final_draft/*.bib
+final_draft/*.sty
+final_draft/*.txt
+
+# Working writeups (thesis PDF is canonical)
+writeups/
+
+# Documentation (derivable from code + paper)
+docs/
+
+# Claude Code project memory
+CLAUDE.md
+.claude/
+
+# Other working docs
+CODEX_PROMPT.md
+PORT_MARKET_MODERATOR_SPEC.md
+SECTION6_ENFORCEMENT_SOVEREIGNTY.md
+extensions/*.md
+experiments/spatial_incursion_tests/*.md
+
+# Minderoo external data
+minderoo/
+
+# Enforcement external data
+enforcement/iuu_index_raw/
+enforcement/*.zip
+enforcement/*.json
+enforcement/tables/
+
+# Exploration and one-off scripts (not in final pipeline)
+explore_*.py
+compare_*.py
+intro/explore_*.py
+
+# Animation/presentation scripts
+make_animation.py
+make_cluster_gifs.py
+make_displacement_gif.py
+make_presentation_figures.py
+make_eez_dark_ranking.py
+make_guinea_dark_dominant.py
+regenerate_gridsearch.py
+test_spatial_autocorrelation.py
+presentation/
+
+# Temp files
+~$*
+=1.0.0
+.Rhistory
